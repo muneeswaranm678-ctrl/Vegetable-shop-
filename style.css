@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5fff5;
+  color: #333;
+}
+
+header {
+  background: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 50px;
+  padding: 10px;
+}
+
+.product {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 15px;
+}
+
+.product img {
+  width: 50%;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+footer {
+  background: #333;
+  color: red;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 20px;
+}
+.fly {
+  position: relative;
+  font-size: 50px;
+  animation: flyaway 3s ease-in-out infinite;
+}
+.fly1 {
+  position: relative;
+  font-size: 50px;
+  animation: flyaway 3s ease-in-out infinite;
+}
+
+@keyframes flyaway {
+  0% {
+    left: 0;
+    top: 0;
+    transform: rotate(0deg);
+  }
+  50% {
+    left: 50%;
+    top: -100px;
+    transform: rotate(20deg);
+  }
+  100% {
+    left: 100%;
+    top: 0;
+    transform: rotate(-20deg);
+  }
+}
